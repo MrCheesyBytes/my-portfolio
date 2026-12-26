@@ -51,8 +51,7 @@ export interface Project {
 }
 
 /**
- * Carried over from the old site and hidden for now.
- * Set published to true for the ones you have built, and add a link if there is one.
+ * Set published to false to hide a project. Add link to point its title at a repo or write-up.
  */
 export const projects: Project[] = [
   {
@@ -60,14 +59,14 @@ export const projects: Project[] = [
     body: 'A Python scanner that finds open ports, identifies the services behind them and flags possible weaknesses. It limits its own speed and logs every scan.',
     tools: 'Python, Scapy, Nmap, SQLite',
     image: 'project-scanner.jpg',
-    published: false,
+    published: true,
   },
   {
     title: 'Encrypted chat',
     body: 'A peer-to-peer chat app with end-to-end encryption and a fresh key for every session, so the server never sees a readable message.',
     tools: 'TypeScript, Node.js, WebCrypto, WebSocket',
     image: 'project-chat.jpg',
-    published: false,
+    published: true,
   },
 ];
 

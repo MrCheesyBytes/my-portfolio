@@ -34,9 +34,9 @@ Video prompt (attach the image as the first frame):
 
 > The white plug moves smoothly forward and clicks into the port. A moment later a small green light on the port turns on and stays on. The cable settles gently. Fixed camera, no cuts, no text. Hold still for the last two seconds.
 
-### 3. Project covers (optional): `project-scanner.jpg`, `project-chat.jpg`
+### 3. Project covers: `project-scanner.jpg`, `project-chat.jpg`
 
-Only needed if you publish those two projects (see `src/lib/content.ts`). Shape: 3:2.
+Where: beside each project in "Other things I've built". Shape: 3:2.
 
 Scanner:
 
